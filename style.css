@@ -92,8 +92,9 @@ display:block;}
   .category-card, .product-card { padding: 16px; }.callout { flex-direction: column; align-items: flex-start; }
   .page-banner { padding: 48px 20px; }.contact-card, .enquiry-form { padding: 22px; }
   .brand{width:38px; height:38px; }
-  .brand span{ font-size:11px;}
+  .brand span{ font-size:11px; line-height:1.2;}
   .brand small{ font-size:11px;}
+  
 }
 @media (max-width: 360px) { .category-grid, .product-grid { grid-template-columns: 1fr; } }
 /* Tablets */
