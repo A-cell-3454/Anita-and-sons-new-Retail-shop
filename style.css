@@ -33,7 +33,7 @@ a { color: inherit; }
   color: var(--white);
   background: 
     linear-gradient(rgba(16, 38, 30, 0.58), rgba(16, 38, 30, 0.68)),
-    url("..shop.jpg") center top / cover no-repeat;
+    url("../shop.jpg") center top / cover no-repeat;
 }
 .hero-content { max-width: 780px; margin: 0 auto; }
 .eyebrow { color: #63833b; font-size: .75rem; font-weight: 800; letter-spacing: .16em; }
